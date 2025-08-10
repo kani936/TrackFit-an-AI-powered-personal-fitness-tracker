@@ -38,8 +38,4 @@ cd Personal-Fitness-Tracker
 pip install -r requirements.txt
 3️⃣ Run the Application
 streamlit run app.py
-📷 Screenshots
-(Add screenshots of the web application interface and model results here)
 
-📜 License
-This project is licensed under the MIT License.
